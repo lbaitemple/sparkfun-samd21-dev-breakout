@@ -1,0 +1,24 @@
+{
+    "name": "sparkfun samd21 dev breakout",
+    "description": "",
+    "dependencies": {
+        "sparkfun-samd21-dev-breakout": "*",
+        "pxt-samd21-zumo-rl": "github:lbaitemple/pxt-zumo-rl#v0.0.3"
+    },
+    "files": [
+        "main.blocks",
+        "main.ts",
+        "README.md"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "target": "0.15.80",
+        "targetId": "maker"
+    },
+    "supportedTargets": [
+        "maker"
+    ],
+    "preferredEditor": "blocksprj"
+}
